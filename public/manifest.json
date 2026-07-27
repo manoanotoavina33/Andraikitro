@@ -1,0 +1,9 @@
+{
+  "name": "Mes Tâches",
+  "short_name": "Tâches",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFCE1",
+  "theme_color": "#FFBE91",
+  "icons": []
+}
